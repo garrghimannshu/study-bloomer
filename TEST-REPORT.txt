@@ -1,0 +1,24 @@
+STUDY BLOOMER — PRE-RELEASE CHECK REPORT
+Date: 2026-12-27
+
+PASSED
+- Main JavaScript parses successfully with Node.js syntax checker.
+- Service worker JavaScript parses successfully with Node.js syntax checker.
+- HTML parses without Python HTMLParser errors.
+- No duplicate HTML element IDs were found.
+- All literal getElementById / $() references checked against existing HTML IDs.
+- Web app manifest parses as valid JSON.
+- All three PNG app icons exist and match their declared pixel dimensions.
+- Archive contents and local project file paths were checked.
+- Legacy localStorage key studybloom_v1 is retained for continuity with existing browser data.
+
+NOT YET VERIFIED / REQUIRED BEFORE PUBLIC RELEASE
+- Full interactive browser automation could not run in this environment because Chromium navigation was blocked by the environment's browser policy.
+- Physical Android phone and tablet testing is still required.
+- Multi-browser and real offline/online transition testing is still required.
+- No public HTTPS deployment has been performed.
+- No secure authentication or cloud database is configured. Student accounts and cross-device cloud sync are not included.
+- Scheduled notifications while the app is closed are not guaranteed.
+- Google Play listing / Android package is not created.
+
+This is a development package with static and syntax checks, not a certification of production readiness.
